@@ -10,7 +10,7 @@
 # Please use it in a system that can block subdomains.
 #
 #
-# Lastupdate: 2026-10-22
+# Lastupdate: 2026-11-19
 #
 
 domain.dummy280280.net
@@ -2994,6 +2994,7 @@ traffic-media.co.uk
 attacheatableoverlabor.com
 prefecturesuggestions.com
 traffmovie.com
+re-n-ai.com
 
 
 
