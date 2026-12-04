@@ -10,7 +10,7 @@
 # Please use it in a system that can block subdomains.
 #
 #
-# Lastupdate: 2026-11-19
+# Lastupdate: 2026-12-03
 #
 
 domain.dummy280280.net
@@ -2995,6 +2995,7 @@ attacheatableoverlabor.com
 prefecturesuggestions.com
 traffmovie.com
 re-n-ai.com
+idealistic-revenue.com
 
 
 
