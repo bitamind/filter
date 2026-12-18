@@ -10,7 +10,7 @@
 # Please use it in a system that can block subdomains.
 #
 #
-# Lastupdate: 2026-12-03
+# Lastupdate: 2026-12-17
 #
 
 domain.dummy280280.net
@@ -2996,7 +2996,8 @@ prefecturesuggestions.com
 traffmovie.com
 re-n-ai.com
 idealistic-revenue.com
-
+web-sdk-cdn.singular.net
+lnkx.one
 
 
 
